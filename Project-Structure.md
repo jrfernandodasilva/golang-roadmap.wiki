@@ -27,5 +27,5 @@ Makefile            # File used by make to automate recurring tasks
 ```
 
 ### See too
-- [Golang: Como organizar pastas e arquivos em projetos Go](https://youtu.be/OFud4iPuAH8?list=PL5aY_NrL1rjucQqO21QH8KclsLDYu1BIg)
-- [Go Standards](https://github.com/golang-standards/project-layout)
+- [[Github] Go Standards](https://github.com/golang-standards/project-layout)
+- [[Youtube] Golang: Como organizar pastas e arquivos em projetos Go](https://youtu.be/OFud4iPuAH8?list=PL5aY_NrL1rjucQqO21QH8KclsLDYu1BIg)
