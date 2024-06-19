@@ -17,7 +17,7 @@ go mod init github.com/jrfernandodasilva/golang-roadmap
 ├── pkg/            # Exportable and reusable code for other projects
 ├── scripts/        # Utility scripts for various tasks
 ├── test/           # Test code, including mocks and utilities
-├── web/            # Web interface related files
+├── web/            # Web interface related files, assets, static images and files
 ├── website/        # Static site files documenting the project
 docker-compose.yml  # Docker Compose configuration file
 Dockerfile          # Docker configuration file for development
