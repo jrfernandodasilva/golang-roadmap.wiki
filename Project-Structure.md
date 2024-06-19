@@ -1,5 +1,5 @@
 ### Setup
-This document outlines the folder structure of a **Golang** project, initialized with the command:
+This document outlines the folder structure of a **Golang** project, initialized your module with the command:
 ```bash
 go mod init github.com/jrfernandodasilva/golang-roadmap
 # go mod init github.com/<account>/<repo-name>
